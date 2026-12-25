@@ -1,33 +1,42 @@
-# Hi, I'm Shivam Kumar 👋
+<h1 align="center">Hi 👋, I'm Shivam Kumar</h1>
 
-**Aspiring Software Engineer | Applied AI & Computer Vision**
+<h3 align="center">Aspiring Software Engineer | AI &amp; ML Enthusiast</h3>
 
-I'm a B.Tech Computer Science and Engineering student (2023–2027) at Kalasalingam Academy of Research and Education. I enjoy building practical software, solving problems and exploring AI applications.
+🎓 Final-year B.Tech CSE (AI & ML) student at Kalasalingam Academy of Research and Education.
 
-## Technical Skills
+- 🔭 Currently working on **AI & ML projects**
+- 🎓 Completed the **Gen AI Mastery Course at Infoziant**, covering generative AI, LLMs and RAG
+- 💬 Ask me about **Python, AI, Machine Learning and Computer Vision**
+- 🤝 Open to collaboration and software engineering opportunities
 
-**Languages:** Java · Python · C  
-**Databases:** SQL  
-**Core concepts:** Data Structures & Algorithms · Object-Oriented Programming  
-**Tools:** Git · GitHub · VS Code  
-**Interests:** Machine Learning · Computer Vision · Software Development
+---
 
-## Featured Project
+## Languages & Tools
 
-**[Retinopathy Detection System](https://github.com/shivamkr2312/retinopathy-detection-system)**  
-An academic deep learning project exploring retinal image classification, hybrid CNN architectures, Grad-CAM explainability and a web-based interface. Research prototype, not for clinical diagnosis.
+<img src="https://skillicons.dev/icons?i=java,py,c,js,html,css&amp;perline=6" alt="Java, Python, C, JavaScript, HTML, CSS" />
 
-## Experience & Achievements
+<img src="https://skillicons.dev/icons?i=react,flask,tensorflow,firebase,cloudflare,sqlite&amp;perline=6" alt="React, Flask, TensorFlow, Firebase, Cloudflare, SQLite" />
 
-- Software Development Intern at Zidio (3 months)
-- IEEE conference research paper on real-time hand gesture recognition
-- Third prize, Arogya Buddhi Manthan 2026 (AI for Healthcare Innovation Ideathon)
-- 250+ coding problems solved across CodeChef, LeetCode and CodeTantra
+<img src="https://skillicons.dev/icons?i=git,github,vscode&amp;perline=6" alt="Git, GitHub, VS Code" />
 
-## Currently Exploring
+---
 
-- Backend and full-stack software development
-- Applied AI and intelligent systems
-- Building practical, well-documented projects
+## Featured Projects
 
-Open to learning, collaboration and software engineering opportunities.
+**[PocketLedger](https://github.com/shivamkr2312/PocketLedger)** – Personal expense tracking and bill splitting. [Live demo](https://pocketledger.shivamkr2312.workers.dev/)
+
+**[Retinopathy Detection System](https://github.com/shivamkr2312/retinopathy-detection-system)** – Deep learning and explainable AI for retinal image classification.
+
+---
+
+## Achievements
+
+- 📄 IEEE conference research paper on real-time hand gesture recognition
+- 🏆 Third prize, Arogya Buddhi Manthan 2026
+- 💻 250+ coding problems solved
+
+---
+
+## Connect with me
+
+<a href="https://github.com/shivamkr2312"><img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub" /></a>
